@@ -1,11 +1,11 @@
-# Ignore virtual environments
+# Ignore virtual environment
 venv/
 __pycache__/
 
-# Ignore dataset & model files
+# Ignore data and models
 *.pkl
 *.csv
 
-# VS Code settings
-.vscode/
+# Ignore system/IDE files
 .DS_Store
+.vscode/
